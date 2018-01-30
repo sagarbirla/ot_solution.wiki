@@ -1,8 +1,8 @@
 ## # Setup Broker
 
-apt-get update
-apt install python-pip
-apt-get install rabbitmq-server
+apt-get update </br>
+apt install python-pip </br>
+apt-get install rabbitmq-server </br>
 
 ### Setup RabbitMQ
 rabbitmqctl add_user <user> <user_password>

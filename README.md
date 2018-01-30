@@ -1,13 +1,12 @@
-## # Setup Broker
+## Setup Broker
 
-apt-get update </br>
+apt-get update
 
+apt install python-pip
 
-apt install python-pip </br>
+pip install celery
 
-apt-get install rabbitmq-server </br>
-
-
+apt-get install rabbitmq-server
 
 ### Setup RabbitMQ
 rabbitmqctl add_user <user> <user_password>
@@ -21,3 +20,11 @@ rabbitmqctl set_permissions -p test_broker_vhost <user> ".*" ".*" ".*"
 rabbitmqctl set_permissions -p test_backend_vhost <user> ".*" ".*" ".*"
 
 Restart RabbitMQ
+
+## Setup Worker
+
+apt-get update
+
+apt install python-pip
+
+pip install celery
